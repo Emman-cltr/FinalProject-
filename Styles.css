@@ -1,0 +1,12 @@
+.item {
+  border: 2px solid gray;   /* thickness, colour */
+  border-radius: 10px;      /* how curved the corners are */
+  padding: 12px;            /* space inside the box */
+  margin-bottom: 12px;      /* gap between boxes */
+  width :fit-content;
+  background-color: aquamarine;
+}
+
+body {
+  
+}
