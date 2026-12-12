@@ -1,12 +1,55 @@
 .item {
+  flex: 0 1 auto;              /*boxes stay as wide as their content */
+  min-width: 0;
   border: 2px solid gray;   /* thickness, colour */
   border-radius: 10px;      /* how curved the corners are */
   padding: 12px;            /* space inside the box */
   margin-bottom: 12px;      /* gap between boxes */
-  width :fit-content;
   background-color: aquamarine;
 }
 
+.item pre {
+  max-height: 100px;       /* tallest the code area can get */
+  overflow-y: auto;        /* up-and-down scrollbar, only when needed */
+  white-space: pre-wrap;   /* keep line breaks, and wrap long lines */
+}
+
 body {
-  
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 15px;
+}
+
+#links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* the whole scrollbar */
+.item pre::-webkit-scrollbar {
+  width: 7px;              /* thickness of the up-and-down bar */
+}
+
+/* the track it slides in */
+.item pre::-webkit-scrollbar-track {
+  background: white;
+}
+
+/* the part you drag */
+.item pre::-webkit-scrollbar-thumb {
+  background: teal;
+  border-radius: 4px;      /* rounded ends */
+}
+
+.item pre::-webkit-scrollbar-thumb:hover{
+    background-color: rgba(0, 128, 128, 0.888);
 }

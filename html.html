@@ -27,22 +27,191 @@
             <div class="cards">
                 <article class="item">
                     <h3>&lt;p&gt; : Paragraph</h3>
-                    <p>Groups sentences into a block of text, with space above and below it.</p>
+                    <p>A block of text.</p>
                     <pre><code>&lt;p&gt;I am learning HTML.&lt;/p&gt;</code></pre>
                 </article>
 
                 <article class="item">
+                    <h3>&lt;h1&gt; to &lt;h6&gt; : Headings</h3>
+                    <p>Titles, from most important (h1) to least (h6).</p>
+                    <pre><code>&lt;h2&gt;My Notes&lt;/h2&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;a&gt; : Link</h3>
+                    <p>Goes to another page or website.</p>
+                    <pre><code>&lt;a href="css.html"&gt;CSS&lt;/a&gt;</code></pre>
+                </article>
+
+                <article class="item">
                     <h3>&lt;img&gt; : Image</h3>
-                    <p>Shows a picture. The alt text describes it if the image can't load or someone uses a screen
-                        reader.
-                    </p>
-                    <pre><code>&lt;img src="photo.jpg" alt="A volleyball on a court"&gt;</code></pre>
+                    <p>Shows a picture. Alt text describes it.</p>
+                    <pre><code>&lt;img src="photo.jpg" alt="A volleyball"&gt;</code></pre>
                 </article>
 
                 <article class="item">
                     <h3>&lt;ul&gt; : Unordered List</h3>
-                    <p>A bulleted list, for items where the order doesn't matter.</p>
-                    <pre><code>&lt;ul&gt; &lt;li&gt;HTML&lt;/li&gt;&lt;li&gt;CSS&lt;/li&gt; &lt;/ul&gt;</code></pre>
+                    <p>A bulleted list.</p>
+                    <pre><code>&lt;ul&gt;&lt;li&gt;CSS&lt;/li&gt;&lt;/ul&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;ol&gt; : Ordered List</h3>
+                    <p>A numbered list, where order matters.</p>
+                    <pre><code>&lt;ol&gt;&lt;li&gt;Wake up&lt;/li&gt;&lt;/ol&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;li&gt; : List Item</h3>
+                    <p>One entry inside a list.</p>
+                    <pre><code>&lt;li&gt;HTML&lt;/li&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;div&gt; : Division</h3>
+                    <p>A general block container for grouping.</p>
+                    <pre><code>&lt;div class="cards"&gt;...&lt;/div&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;span&gt; : Span</h3>
+                    <p>A container for a small part of a line.</p>
+                    <pre><code>&lt;span class="note"&gt;New&lt;/span&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;nav&gt; : Navigation</h3>
+                    <p>Holds the main menu links.</p>
+                    <pre><code>&lt;nav&gt;...&lt;/nav&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;header&gt; : Header</h3>
+                    <p>The introduction area of a page or section.</p>
+                    <pre><code>&lt;header&gt;...&lt;/header&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;footer&gt; : Footer</h3>
+                    <p>The closing area, often for name and year.</p>
+                    <pre><code>&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;table&gt; : Table</h3>
+                    <p>Shows data in rows and columns.</p>
+                    <pre><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;form&gt; : Form</h3>
+                    <p>Collects input from the user.</p>
+                    <pre><code>&lt;form&gt;&lt;input type="text"&gt;&lt;/form&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;button&gt; : Button</h3>
+                    <p>Something the user clicks to do an action.</p>
+                    <pre><code>&lt;button&gt;Copy&lt;/button&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;select&gt; : Dropdown</h3>
+                    <p>Lets the user pick from a list of choices.</p>
+                    <pre><code>&lt;label for="topic"&gt;Topic&lt;/label&gt;
+&lt;select id="topic"&gt;
+  &lt;option&gt;HTML&lt;/option&gt;
+  &lt;option&gt;CSS&lt;/option&gt;
+  &lt;option&gt;JavaScript&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;thead&gt; and &lt;tbody&gt; : Table Sections</h3>
+                    <p>Separate a table's headings from its data.</p>
+                    <pre><code>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Tag&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;p&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;main&gt; : Main Content</h3>
+                    <p>Holds the unique content of the page. Use it once.</p>
+                    <pre><code>&lt;body&gt;
+  &lt;header&gt;...&lt;/header&gt;
+  &lt;main&gt;
+    &lt;section&gt;...&lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;...&lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;strong&gt; : Important Text</h3>
+                    <p>Marks text as important, usually shown in bold.</p>
+                    <pre><code>&lt;p&gt;&lt;strong&gt;Save&lt;/strong&gt; your work.&lt;/p&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;input&gt; : Input Field</h3>
+                    <p>A box where the user types or makes a choice.</p>
+                    <pre><code>&lt;input type="text" placeholder="Your name"&gt;
+&lt;input type="email"&gt;
+&lt;input type="password"&gt;
+&lt;input type="number"&gt;
+&lt;input type="date"&gt;
+&lt;input type="checkbox"&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;label&gt; : Label</h3>
+                    <p>Names a form field.</p>
+                    <pre><code>&lt;label for="name"&gt;Name&lt;/label&gt;
+&lt;input id="name"&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;textarea&gt; : Text Area</h3>
+                    <p>A larger box for several lines of text.</p>
+                    <pre><code>&lt;textarea rows="4"&gt;&lt;/textarea&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;em&gt; : Emphasis</h3>
+                    <p>Stresses a word, usually shown in italics.</p>
+                    <pre><code>&lt;em&gt;really&lt;/em&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;br&gt; : Line Break</h3>
+                    <p>Starts a new line. It has no closing tag.</p>
+                    <pre><code>Line one&lt;br&gt;Line two</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;hr&gt; : Divider</h3>
+                    <p>Marks a change of topic, shown as a line.</p>
+                    <pre><code>&lt;hr&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;video&gt; : Video</h3>
+                    <p>Plays a video on the page.</p>
+                    <pre><code>&lt;video controls width="300"&gt;
+  &lt;source src="clip.mp4" type="video/mp4"&gt;
+  Your browser can't play this video.
+&lt;/video&gt;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>&lt;audio&gt; : Audio</h3>
+                    <p>Plays sound on the page.</p>
+                    <pre><code>&lt;audio controls src="song.mp3"&gt;&lt;/audio&gt;</code></pre>
                 </article>
             </div>
         </section>
