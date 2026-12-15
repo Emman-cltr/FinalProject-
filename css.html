@@ -23,13 +23,247 @@
 
     <main>
         <section>
-            <h2>CSS Elements</h2>
+            <h2>CSS Properties</h2>
 
-            <article class="item">
-                <h3><!-- TODO: name --></h3>
-                <p><!-- TODO: what it does --></p>
-                <pre><code><!-- TODO: example --></code></pre>
-            </article>
+             <input type="text" id="search" placeholder="Search CSS Properties.." aria-label="Search HTML elements">
+
+            <div class="cards">
+
+                <article class="item">
+                    <h3>color</h3>
+                    <p>Sets the text colour.</p>
+                    <pre><code>h1 { color: teal; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>background-color</h3>
+                    <p>Sets the colour behind an element.</p>
+                    <pre><code>.item { background-color: aquamarine; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>font-family</h3>
+                    <p>Chooses the font, with a backup.</p>
+                    <pre><code>body { font-family: Arial, sans-serif; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>font-size</h3>
+                    <p>Sets how big the text is.</p>
+                    <pre><code>p { font-size: 18px; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>text-align</h3>
+                    <p>Lines text up left, right or centre.</p>
+                    <pre><code>h1 { text-align: center; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>margin</h3>
+                    <p>Space outside an element's border.</p>
+                    <pre><code>.item { margin: 10px; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>padding</h3>
+                    <p>Space between the content and the border.</p>
+                    <pre><code>.item { padding: 12px; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>border</h3>
+                    <p>A line around an element.</p>
+                    <pre><code>.item { border: 2px solid gray; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>border-radius</h3>
+                    <p>Rounds the corners.</p>
+                    <pre><code>.item { border-radius: 10px; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>width and max-width</h3>
+                    <p>Set how wide something is, or can get.</p>
+                    <pre><code>img {
+  width: 100%;
+  max-width: 300px;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>display: inline-block</h3>
+                    <p>Stays in the line but accepts a width and height.</p>
+                    <pre><code>a {
+  display: inline-block;
+  width: 120px;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>display: flex</h3>
+                    <p>Arranges an element's children in a row or column.</p>
+                    <pre><code>.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>overflow</h3>
+                    <p>Controls content that doesn't fit its box.</p>
+                    <pre><code>pre {
+  max-height: 100px;
+  overflow-y: auto;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>:hover</h3>
+                    <p>Styles an element while the mouse is over it.</p>
+                    <pre><code>a:hover { color: orange; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>box-shadow</h3>
+                    <p>Adds a shadow around a box.</p>
+                    <pre><code>.item { box-shadow: 0 2px 6px gray; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>@media</h3>
+                    <p>Applies styles only at certain screen sizes.</p>
+                    <pre><code>@media (max-width: 600px) {
+  body { font-size: 14px; }
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>font-weight</h3>
+                    <p>Sets how bold the text is.</p>
+                    <pre><code>h3 { font-weight: bold; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>line-height</h3>
+                    <p>Sets the space between lines of text.</p>
+                    <pre><code>p { line-height: 1.5; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>justify-content</h3>
+                    <p>Positions flex items along the row or column.</p>
+                    <pre><code>#links {
+  display: flex;
+  justify-content: center;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>align-items</h3>
+                    <p>Lines flex items up across the other direction.</p>
+                    <pre><code>header {
+  display: flex;
+  align-items: center;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>position: sticky</h3>
+                    <p>Keeps an element in view as you scroll.</p>
+                    <pre><code>nav {
+  position: sticky;
+  top: 0;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>cursor</h3>
+                    <p>Changes the mouse pointer.</p>
+                    <pre><code>button { cursor: pointer; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>transition</h3>
+                    <p>Makes a style change happen smoothly.</p>
+                    <pre><code>a { transition: color 0.3s; }
+a:hover { color: orange; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>grid</h3>
+                    <p>Lays items out in rows and columns.</p>
+                    <pre><code>.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>opacity</h3>
+                    <p>Makes an element see-through. 0 is invisible and 1 is solid.</p>
+                    <pre><code>img { opacity: 0.5; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>text-transform</h3>
+                    <p>Changes capitalisation without retyping the text.</p>
+                    <pre><code>h2 { text-transform: uppercase; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>text-decoration</h3>
+                    <p>Adds or removes lines on text, such as link underlines.</p>
+                    <pre><code>a { text-decoration: none; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>box-sizing</h3>
+                    <p>Includes padding and border in an element's width and height.</p>
+                    <pre><code>* { box-sizing: border-box; }</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>transform</h3>
+                    <p>Moves, rotates or resizes an element without shifting its neighbours.</p>
+                    <pre><code>.item:hover {
+  transform: scale(1.03);
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>linear-gradient</h3>
+                    <p>Blends colours smoothly across a background.</p>
+                    <pre><code>header {
+  background: linear-gradient(
+    to right,
+    teal,
+    aquamarine
+  );
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>CSS variables</h3>
+                    <p>Store a value once and reuse it, so colours are easy to change.</p>
+                    <pre><code>:root {
+  --main: teal;
+}
+h1 {
+  color: var(--main);
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>:focus</h3>
+                    <p>Styles the element that is currently selected, such as a text box.</p>
+                    <pre><code>input:focus {
+  border-color: teal;
+}</code></pre>
+                </article>
+            </div>
         </section>
     </main>
 

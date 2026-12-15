@@ -1,55 +1,165 @@
-.item {
-  flex: 0 1 auto;              /*boxes stay as wide as their content */
-  min-width: 0;
-  border: 2px solid gray;   /* thickness, colour */
-  border-radius: 10px;      /* how curved the corners are */
-  padding: 12px;            /* space inside the box */
-  margin-bottom: 12px;      /* gap between boxes */
-  background-color: aquamarine;
-}
-
-.item pre {
-  max-height: 100px;       /* tallest the code area can get */
-  overflow-y: auto;        /* up-and-down scrollbar, only when needed */
-  white-space: pre-wrap;   /* keep line breaks, and wrap long lines */
+/* ---------- 1. Basics ---------- */
+* {
+  box-sizing: border-box;      /* padding and borders count inside widths */
 }
 
 body {
-  font-family: Arial, sans-serif;
   margin: 0;
-  padding: 15px;
+  min-height: 100vh;           /* at least the full screen height */
+  display: flex;
+  flex-direction: column;      /* header, main, footer stacked */
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: rgb(123, 193, 255);
+  color: #1f2933;
+}
+
+/* ---------- 2. Header and navigation ---------- */
+header {
+  background-color: #0b2545;
+  padding: 16px;
+  text-align: center;
+}
+
+#mainheader {
+  color: white;
+  margin: 0 0 12px;
 }
 
 #links {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  justify-content: center;
+  gap: 8px;
   list-style: none;
+  margin: 0;
   padding: 0;
 }
 
+#links a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+#links a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- 3. Main content ---------- */
+main {
+  flex: 1;                     /* grows, pushing the footer down */
+  width: 100%;
+  max-width: 1100px;           /* stops lines getting too wide */
+  margin: 0 auto;              /* centres main */
+  padding: 0 16px;
+  text-align: center;
+}
+
+h2 {
+  color: #0b2545;
+  margin-top: 32px;
+}
+
+/* ---------- 4. Search box ---------- */
+#search {
+  width: 90%;
+  max-width: 400px;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* ---------- 5. Cards ---------- */
 .cards {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-wrap: wrap;             /* boxes drop to the next line when needed */
+  justify-content: center;     /* rows gather in the middle */
+  gap: 16px;
 }
 
-/* the whole scrollbar */
+.item {
+  flex: 0 1 auto;              /* each box is as wide as its content */
+  min-width: 0;
+  max-width: 100%;
+  background-color: #e6fff5;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 8px 12px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Home page cards keep a fixed width */
+.home .item {
+  flex: 0 1 250px;
+}
+
+/* ---------- 6. Code examples ---------- */
+.item pre {
+  text-align: left;
+  max-height: 100px;           /* taller code scrolls */
+  overflow-y: auto;
+  white-space: pre-wrap;
+  background-color: white;
+  padding: 8px;
+  border-radius: 6px;
+}
+
 .item pre::-webkit-scrollbar {
-  width: 7px;              /* thickness of the up-and-down bar */
+  width: 8px;
 }
 
-/* the track it slides in */
 .item pre::-webkit-scrollbar-track {
   background: white;
 }
 
-/* the part you drag */
 .item pre::-webkit-scrollbar-thumb {
   background: teal;
-  border-radius: 4px;      /* rounded ends */
+  border-radius: 4px;
 }
 
-.item pre::-webkit-scrollbar-thumb:hover{
-    background-color: rgba(0, 128, 128, 0.888);
+/* ---------- 7. Buttons and focus ---------- */
+.button {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: teal;
+  color: white;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #0b2545;
+}
+
+a:focus,
+input:focus {
+  outline: 3px solid #0b2545;
+  outline-offset: 2px;
+}
+
+/* ---------- 8. Footer ---------- */
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #0b2545;
+}
+
+/* ---------- 9. Small screens ---------- */
+@media (max-width: 600px) {
+  .item,
+  .home .item {
+    flex: 1 1 100%;            /* one card per row on phones */
+  }
 }

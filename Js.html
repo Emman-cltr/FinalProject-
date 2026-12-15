@@ -23,13 +23,261 @@
 
     <main>
         <section>
-            <h2>JavaScript Elements</h2>
+            <h2>JavaScript Basics</h2>
 
-            <article class="item">
-                <h3><!-- TODO: name --></h3>
-                <p><!-- TODO: what it does --></p>
-                <pre><code><!-- TODO: example --></code></pre>
-            </article>
+                 <input type="text" id="search" placeholder="Search JavaScript Basics..." aria-label="Search HTML elements">
+
+            <div class="cards">
+                <article class="item">
+                    <h3>const and let</h3>
+                    <p>Both create variables. Use const when the name won't be reassigned, and let when its value needs
+                        to change.</p>
+                    <pre><code>const name = "Jola"; // cannot be reassigned
+let score = 0;       // can change
+score = 10;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>function</h3>
+                    <p>A named, reusable block of code. It can take inputs (parameters) and send back a result with
+                        return.</p>
+                    <pre><code>function greet(name) {
+  return "Hello " + name;
+}
+greet("Jola"); // "Hello Jola"</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>document.querySelector()</h3>
+                    <p>Finds the first element on the page that matches a CSS selector. It gives back null if nothing
+                        matches.</p>
+                    <pre><code>// # means id, . means class
+const box = document.querySelector("#search");</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>if / else</h3>
+                    <p>Makes a decision. The first block runs when the condition is true; otherwise the else block runs.
+                    </p>
+                    <pre><code>if (score > 50) {
+  console.log("Pass");
+} else {
+  console.log("Try again");
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>for loop</h3>
+                    <p>Repeats code while a condition is true. It has a starting value, a condition and a step.</p>
+                    <pre><code>// prints 0, 1, 2, 3, 4
+for (let i = 0; i &lt; 5; i++) {
+  console.log(i);
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>Array</h3>
+                    <p>An ordered list of values in one variable. Positions, called indexes, start at 0.</p>
+                    <pre><code>const langs = ["HTML", "CSS"];
+langs.push("JavaScript"); // add to end
+console.log(langs[0]);    // HTML</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>forEach</h3>
+                    <p>Runs a function once for every item in an array, in order, with no counter to manage.</p>
+                    <pre><code>langs.forEach(function (lang) {
+  console.log(lang);
+});</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>Object</h3>
+                    <p>Stores related information as name and value pairs. Use a dot to read a value.</p>
+                    <pre><code>const user = {
+  name: "Jola",
+  year: 2026
+};
+console.log(user.name); // Jola</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>addEventListener</h3>
+                    <p>Waits for an event, such as a click or typing, then runs your function.</p>
+                    <pre><code>const button = document.querySelector("button");
+button.addEventListener("click", function () {
+  alert("Clicked!");
+});</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>textContent</h3>
+                    <p>Reads or replaces the text inside an element. Any tags you assign show as plain text.</p>
+                    <pre><code>const title = document.querySelector("h1");
+title.textContent = "New title";</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>classList</h3>
+                    <p>Adds, removes or switches an element's CSS classes, so JavaScript can change how it looks.</p>
+                    <pre><code>// adds "dark" if missing, removes it if present
+document.body.classList.toggle("dark");</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>console.log()</h3>
+                    <p>Prints a message in the browser's developer console (F12). Very useful for finding mistakes.</p>
+                    <pre><code>console.log("Score is", score);</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>Template string</h3>
+                    <p>Text written between backticks that lets you insert variables with ${ }.</p>
+                    <pre><code>const msg = `Hello ${name}!`;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>=== (strict equality)</h3>
+                    <p>True only when both the value and the type match. It avoids surprises from ==, which converts
+                        types.</p>
+                    <pre><code>5 === 5    // true
+5 === "5"  // false
+5 == "5"   // true</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>Arrow function</h3>
+                    <p>A shorter way to write a function. With one expression and no braces, the result is returned
+                        automatically.</p>
+                    <pre><code>const double = (n) => n * 2;
+double(4); // 8</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>switch</h3>
+                    <p>Compares one value against several cases. It's tidier than a long chain of else if.</p>
+                    <pre><code>const day = "Sat";
+switch (day) {
+  case "Sat":
+  case "Sun":
+    console.log("Weekend");
+    break;
+  default:
+    console.log("Weekday");
+}</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>while loop</h3>
+                    <p>Repeats as long as a condition stays true. Change something inside, or it never stops.</p>
+                    <pre><code>let count = 3;
+while (count > 0) {
+  console.log(count);
+  count--;
+}
+console.log("Go!");</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>filter and map</h3>
+                    <p>filter keeps the items that pass a test. map changes every item. Both make a new array.</p>
+                    <pre><code>const scores = [40, 75, 90];
+const passed = scores.filter(
+  (s) => s >= 50
+);
+const bonus = passed.map(
+  (s) => s + 5
+);
+// [80, 95]</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>createElement</h3>
+                    <p>Makes a new element, which you then add to the page.</p>
+                    <pre><code>const list = document.querySelector("ul");
+const item = document.createElement("li");
+item.textContent = "New link";
+list.appendChild(item);
+// the li now appears
+// at the end of the list</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>setTimeout</h3>
+                    <p>Runs code once after a delay, measured in milliseconds.</p>
+                    <pre><code>console.log("Start");
+setTimeout(function () {
+  console.log("2 seconds later");
+}, 2000);
+console.log("This prints second");
+// the delayed line prints last</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>try / catch</h3>
+                    <p>Handles an error so the rest of your script can keep running.</p>
+                    <pre><code>try {
+  const data = JSON.parse("oops");
+  console.log(data);
+} catch (error) {
+  console.log("Not valid JSON");
+}
+console.log("Still running");</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>querySelectorAll()</h3>
+                    <p>Finds every element that matches a selector.</p>
+                    <pre><code>const cards =
+  document.querySelectorAll(".item");</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>input event</h3>
+                    <p>Fires every time the value of a field changes.</p>
+                    <pre><code>search.addEventListener("input", function () {
+  console.log(search.value);
+});</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>value</h3>
+                    <p>Holds what the user typed into a field.</p>
+                    <pre><code>const typed = search.value;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>toLowerCase()</h3>
+                    <p>Converts text to small letters, useful for comparing.</p>
+                    <pre><code>"CSS".toLowerCase(); // "css"</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>includes()</h3>
+                    <p>Checks whether text or an array contains something.</p>
+                    <pre><code>"border-radius".includes("radius"); // true</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>style property</h3>
+                    <p>Changes an element's CSS from JavaScript.</p>
+                    <pre><code>card.style.display = "none";</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>Math.random()</h3>
+                    <p>Gives a random number from 0 up to, but not including, 1.</p>
+                    <pre><code>const dice =
+  Math.floor(Math.random() * 6) + 1;</code></pre>
+                </article>
+
+                <article class="item">
+                    <h3>localStorage</h3>
+                    <p>Saves text in the browser so it's still there after a refresh.</p>
+                    <pre><code>localStorage.setItem("theme", "dark");
+localStorage.getItem("theme"); // "dark"</code></pre>
+                </article>
+            </div>
         </section>
     </main>
 
