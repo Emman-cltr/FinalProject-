@@ -103,6 +103,13 @@ h2 {
 /* Home page cards keep a fixed width */
 .home .item {
   flex: 0 1 250px;
+  display: flex;
+  flex-direction: column;   /* stack the title, text and button */
+}
+
+.home .button {
+  margin-top: auto;         /* pushes the button to the bottom of the card */
+  align-self: center;       /* keeps it centred */
 }
 
 /* ---------- 6. Code examples ---------- */
@@ -162,4 +169,19 @@ footer {
   .home .item {
     flex: 1 1 100%;            /* one card per row on phones */
   }
+}
+
+.copy-btn {
+  margin-top: 8px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: teal;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background-color: #0b2545;
 }

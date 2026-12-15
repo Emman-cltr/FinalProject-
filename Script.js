@@ -23,3 +23,24 @@ if (search) {
     });
   });
 }
+
+// find every code example
+const codeBlocks = document.querySelectorAll("pre");
+
+// go through them one at a time
+codeBlocks.forEach(function (block) {
+
+  // make a button
+  const button = document.createElement("button");
+  button.textContent = "Copy";
+  button.className = "copy-btn";
+
+  // when it is clicked, copy the code's text
+  button.addEventListener("click", function () {
+    navigator.clipboard.writeText(block.textContent);
+    button.textContent = "Copied!";
+  });
+
+  // put the button after the code
+  block.after(button);
+});
